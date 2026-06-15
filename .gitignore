@@ -1,0 +1,6 @@
+.idea/
+api/target/
+react/node_modules/
+react/dist/
+*.iml
+.env

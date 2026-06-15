@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@keyframes pop {
+    0% {
+        transform: scale(0.7) rotateY(90deg);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1) rotateY(0deg);
+        opacity: 1;
+    }
+}
